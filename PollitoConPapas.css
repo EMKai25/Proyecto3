@@ -1,0 +1,74 @@
+/* CSS para curso JavaScript aprenderaprogramar.com*/
+body {
+	font-family: sans-serif; 
+	background-color: #C7586D; 
+	font-size: 14px;
+	padding: 100px;
+}
+h1 {
+	color: white;
+  background-color: #541E2C;
+  text-align: center;
+  font-family: cursive;
+}
+p{
+  font-family: inherit;
+  text-align: center;
+  font-size: 24;
+}
+a {
+	text-decoration: none;
+}
+label {
+	color: maroon; 
+	display:block; 
+	padding:5px;
+}
+.itemsMenu{ 
+	padding: 3px 0px;
+    border-bottom: 1px solid #778;
+    font:bold 16px Verdana, sans-serif; }
+.itemsMenu li { 
+	list-style: none; 
+	display: inline; 
+	margin-left:10px;
+}
+.itemsMenu li a { 
+	padding: 3px 1em;
+    border: 1px solid #778; 
+    border-bottom: none;
+    background: #DDE; 
+    text-decoration: none; 
+}
+.itemsMenu li a:link { 
+	color: #448; 
+}
+.itemsMenu li a:hover {
+	color: #000; 
+	background: #AAE; 
+	border-color: #227;
+} 
+.itemsMenu li a#actual { 
+	background: #AAE; 
+}
+img{
+  width: 500px;
+  height: 340px;
+}
+.imagen-flotante {
+  float: left; /* O float: right; para alinear a la derecha */
+  margin-right: 15px; /* Espacio entre la imagen y el texto */
+  /* Puedes añadir ancho y alto si lo necesitas */
+  width: 500px;
+  height: auto;
+}
+
+/* Para asegurar que el contenido de abajo no se pegue a la imagen */
+.imagen-texto-container::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+h4{
+  font-size: 25px;
+}
